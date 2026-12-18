@@ -89,4 +89,4 @@ spec:
   ports:
     - name: http
       port: 5000
-      targetPort: 5000
+      targetPort: 3000
